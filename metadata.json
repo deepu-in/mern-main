@@ -1,0 +1,6 @@
+{
+  "name": "College Lost and Found Portal",
+  "description": "A secure, role-based web application for college students and admins to report, search, verify, and coordinate lost and found items with integrated messaging and match notifications.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
