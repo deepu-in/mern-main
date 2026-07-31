@@ -1,20 +1,37 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# CampusTrace
 
-# Run and deploy your AI Studio app
+## Project Description
 
-This contains everything you need to run your app locally.
+CampusTrace is a campus Lost and Found platform that helps students report, search, and recover lost or found items within their college campus.
 
-View your app in AI Studio: https://ai.studio/apps/9582ebb0-bd4e-448d-a57f-5ab3ec258ead
+## Features
 
-## Run Locally
+- User registration and login
+- Report lost and found items
+- Search and browse items
+- Item details and status tracking
+- User-to-user messaging
+- Notifications
+- Admin panel
+- Automatic lost/found item matching
+- AI-powered assistance
 
-**Prerequisites:**  Node.js
+## Technologies Used
 
+- React
+- Vite
+- Node.js
+- Express.js
+- MongoDB
+- Mongoose
+- JWT
+- Google Gemini API
+- Tailwind CSS
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+## How to Run
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/deepu-in/mern-main.git
+cd mern-main
